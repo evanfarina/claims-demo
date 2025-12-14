@@ -6,11 +6,6 @@ const Header = function () {
       <p className=''>
         <img className='w-20 bg-black' src={r1Logo} />
       </p>
-      <ul className="">
-        <li>
-          <button>Sign out</button>
-        </li>
-      </ul>
     </div>
   )
 }
